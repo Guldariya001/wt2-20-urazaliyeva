@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #263238;
+    margin: 0;
+    padding: 25px 15px;
+}
+
+main {
+    max-width: 480px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+h1 {
+    text-align: center;
+    color: #2563eb;
+    font-size: 26px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 36px;
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+a {
+    display: inline-block;
+    color: #2563eb;
+    margin: 12px 8px 0 0;
+}
+
+nav {
+    text-align: center;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.error {
+    color: #dc2626;
+    font-size: 13px;
+}
+
+.status {
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.green {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.yellow {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.red {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.history-item {
+    border-bottom: 1px solid #dddddd;
+    padding: 10px 0;
+    overflow-wrap: anywhere;
+}

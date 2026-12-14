@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Attendance Calculator</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <main>
+        <h1>Attendance Calculator</h1>
+
+        <p>Student Clubs and Attendance</p>
+
+        <form action="/calculate" method="POST">
+
+            <label for="totalSessions">
+                Total sessions
+            </label>
+
+            <input
+                type="number"
+                id="totalSessions"
+                name="totalSessions"
+                min="1"
+                step="1"
+                value="{{totalSessions}}"
+                required
+            >
+
+            <span class="error">
+                {{totalSessionsError}}
+            </span>
+
+            <label for="attendedSessions">
+                Attended sessions
+            </label>
+
+            <input
+                type="number"
+                id="attendedSessions"
+                name="attendedSessions"
+                min="0"
+                step="1"
+                value="{{attendedSessions}}"
+                required
+            >
+
+            <span class="error">
+                {{attendedSessionsError}}
+            </span>
+
+            <label for="excusedAbsences">
+                Excused absences
+            </label>
+
+            <input
+                type="number"
+                id="excusedAbsences"
+                name="excusedAbsences"
+                min="0"
+                step="1"
+                value="{{excusedAbsences}}"
+                required
+            >
+
+            <span class="error">
+                {{excusedAbsencesError}}
+            </span>
+
+            <button type="submit">
+                Calculate
+            </button>
+
+        </form>
+
+        <nav>
+            <a href="/history">History</a>
+            <a href="/about">About</a>
+        </nav>
+    </main>
+
+    {{footer}}
+
+    <script>
+        const total = document.getElementById("totalSessions");
+        const attended = document.getElementById("attendedSessions");
+        const excused = document.getElementById("excusedAbsences");
+
+        function updateLimits() {
+            if (total.value !== "") {
+                attended.max = total.value;
+
+                excused.max = Math.max(
+                    0,
+                    Number(total.value) - Number(attended.value)
+                );
+            } else {
+                attended.removeAttribute("max");
+                excused.removeAttribute("max");
+            }
+        }
+
+        total.addEventListener("input", updateLimits);
+        attended.addEventListener("input", updateLimits);
+
+        updateLimits();
+    </script>
+
+</body>
+</html>

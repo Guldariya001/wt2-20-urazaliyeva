@@ -1,0 +1,186 @@
+[
+  {
+    "id": "69aa12b4-dbb9-4988-80b6-e62682b96da4",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 16,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 80,
+      "status": "Eligible",
+      "canMiss": 2
+    },
+    "createdAt": "2026-12-14T17:16:32.151Z"
+  },
+  {
+    "id": "606f6fdd-a258-4d90-af9a-d308cdfaf04e",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 16,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 80,
+      "status": "Eligible",
+      "canMiss": 2
+    },
+    "createdAt": "2026-12-14T17:16:32.148Z"
+  },
+  {
+    "id": "fd1f5374-1179-4ce6-9b14-730a6aa7e5c1",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 16,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 80,
+      "status": "Eligible",
+      "canMiss": 2
+    },
+    "createdAt": "2026-12-14T17:16:32.146Z"
+  },
+  {
+    "id": "97e7b833-5b41-4743-8bed-ee5cb88c52fd",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 16,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 80,
+      "status": "Eligible",
+      "canMiss": 2
+    },
+    "createdAt": "2026-12-14T17:16:32.144Z"
+  },
+  {
+    "id": "063aa2ad-2e94-4728-8913-a257d542daae",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 16,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 80,
+      "status": "Eligible",
+      "canMiss": 2
+    },
+    "createdAt": "2026-12-14T17:16:32.141Z"
+  },
+  {
+    "id": "392699b6-72b7-480e-a79b-ed8de60ea006",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 16,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 80,
+      "status": "Eligible",
+      "canMiss": 2
+    },
+    "createdAt": "2026-12-11T14:15:21.648Z"
+  },
+  {
+    "id": "25f22088-6bef-44f0-b386-7d718ece3853",
+    "studentName": "Urazaliyeva Guldariya",
+    "studentId": "253072",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 15,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 75,
+      "status": "Eligible",
+      "canMiss": 1
+    },
+    "createdAt": "2026-12-10T19:34:39.340Z"
+  },
+  {
+    "id": "42ce00f2-4aa1-4507-9574-d9156ce1256f",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 16,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 80,
+      "status": "Eligible",
+      "canMiss": 2
+    },
+    "createdAt": "2026-12-10T19:23:26.895Z"
+  },
+  {
+    "id": "3ec07df7-17e5-489c-9402-1dfd60c27e62",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 16,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 80,
+      "status": "Eligible",
+      "canMiss": 2
+    },
+    "createdAt": "2026-12-10T19:11:34.939Z"
+  },
+  {
+    "id": "32e5da8d-f954-45b4-bff9-15a7059da56f",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 16,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 80,
+      "status": "Eligible",
+      "canMiss": 2
+    },
+    "createdAt": "2026-12-10T19:09:59.450Z"
+  },
+  {
+    "id": "da78f71d-a959-45f8-99a8-aa2a924412cf",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 10,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 50,
+      "status": "Not eligible",
+      "canMiss": 0
+    },
+    "createdAt": "2026-12-10T19:09:22.186Z"
+  },
+  {
+    "id": "70975678-fe64-4d7b-9504-38c36703fdf0",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 14,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 70,
+      "status": "At risk",
+      "canMiss": 0
+    },
+    "createdAt": "2026-12-10T19:09:07.639Z"
+  },
+  {
+    "id": "3139ca07-7fe0-4b75-92b8-7123f621abc2",
+    "input": {
+      "totalSessions": 20,
+      "attendedSessions": 16,
+      "excusedAbsences": 0
+    },
+    "result": {
+      "attendance": 80,
+      "status": "Eligible",
+      "canMiss": 2
+    },
+    "createdAt": "2026-12-10T19:05:27.212Z"
+  }
+]
