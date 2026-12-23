@@ -1,45 +1,39 @@
-# Attendance Calculator
+# Student Clubs and Attendance
 
-## Assignment 1 - Server-Side Fundamentals
+## Assignment 2 — Web Technologies 2
 
-Student: Urazaliyeva Guldariya
-Student ID: 253072
-Variant: 20
-Domain: Student Clubs and Attendance
+- Student: Guldariya Urazaliyeva
+- Student ID: 253072
+- Group: SE-2521
+- Variant: 20
+- Topic: Student Clubs and Attendance
 
-## Description
+## Project Description
 
-This project is a simple attendance calculator.
-It calculates the attendance percentage and
-shows the student's eligibility status.
+This project is a web application for managing student clubs
+and calculating student attendance.
 
-The application also saves calculation history
-in a JSON file.
+Users can create, view, edit, delete, search, filter and sort
+student clubs. The application also includes an attendance
+calculator and calculation history from Assignment 1.
 
 ## Technologies
 
-- Node.js
-- JavaScript
-- HTML
-- CSS
-- JSON
-- Postman
+- Node.js 24 LTS
+- Express 5
+- EJS
+- HTML and CSS
+- JSON file storage
 
-## How to run
+## How to Run
 
-Install the project:
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-Run tests:
-
-```bash
-npm test
-```
-
-Start the server:
+Start the application:
 
 ```bash
 npm start
@@ -47,82 +41,110 @@ npm start
 
 Open http://localhost:3000 in your browser.
 
-## Environment Variables
+Run tests:
 
-| Variable | Default | Description |
+```bash
+npm test
+```
+
+On Windows PowerShell, npm.cmd can be used instead of npm.
+
+## Project Structure
+
+- routes/ — application routes
+- controllers/ — request and response handling
+- services/ — business logic
+- models/ — data repository
+- middlewares/ — validation, logging and error handling
+- views/ — EJS templates and partials
+- public/ — CSS and static files
+- lib/ — calculator and history storage
+- data/ — JSON data
+- screenshots/ — application screenshots
+
+## Web Pages
+
+| Method | URL | Description |
 |---|---|---|
-| PORT | 3000 | Server port |
+| GET | / | Home page |
+| GET | /clubs | List of student clubs |
+| GET | /clubs/new | Create club form |
+| POST | /clubs | Create a club |
+| GET | /clubs/:id | Club details |
+| GET | /clubs/:id/edit | Edit club form |
+| POST | /clubs/:id | Update a club |
+| POST | /clubs/:id/delete | Delete a club |
+| GET | /calculator | Attendance calculator |
+| POST | /attendance/calculate | Calculate attendance |
+| GET | /attendance/history | Calculation history |
+| POST | /attendance/history/clear | Clear history |
+| GET | /about | Student information |
 
-## Input Fields
+## JSON API
 
-- Total sessions
-- Attended sessions
-- Excused absences
-
-## Attendance Status
-
-- 75% and above: Eligible
-- From 70% to below 75%: At risk
-- Below 70%: Not eligible
-
-## API Endpoints
-
-| Method | Endpoint | Description |
+| Method | URL | Description |
 |---|---|---|
-| GET | / | Main calculator page |
-| POST | /calculate | Calculate attendance |
-| GET | /history | Calculation history page |
-| GET | /about | About the project |
-| GET | /api/calculate | Calculate and return JSON |
+| GET | /api/clubs | Get all clubs |
+| GET | /api/clubs/:id | Get club by ID |
+| GET | /api/calculate | Calculate attendance |
 | GET | /api/history | Get calculation history |
 | DELETE | /api/history | Clear calculation history |
 
-## HTTP Status Codes
+## Search, Filter and Sort
 
-- 200 - Successful request
-- 204 - No content
-- 400 - Invalid input
-- 404 - Route not found
-- 405 - Method not allowed
-- 413 - Request body is too large
-- 500 - Internal server error
+The application supports:
 
-## Testing
+- q — search by club name
+- category — filter by category
+- sort — name or members
+- order — asc or desc
 
-The project contains 7 automated calculator tests.
-I also tested the application using Postman.
+Example:
 
-## Decisions
+`/api/clubs?q=club&category=Technology&sort=name&order=asc`
 
-I used the built-in Node.js HTTP module without
-Express. I separated calculation, validation and
-storage into different modules to make the code
-easier to understand. I used a JSON file to save
-calculation history. Server-side validation
-helps prevent incorrect input.
+## Business Rule
+
+Club names must be unique. If a user tries to create
+a club with an existing name, the application returns
+a 409 Conflict error.
+
+The maximum number of club members must be between
+1 and 100.
+
+## Middleware
+
+- Logger — logs HTTP method, URL, status and duration.
+- Validation — checks user input.
+- Load Item — finds a club by ID.
+- Not Found — handles unknown routes.
+- Error Handler — returns HTML or JSON error responses.
+
+## Error Handling
+
+- 400 — Bad Request
+- 404 — Not Found
+- 409 — Conflict
+- 500 — Internal Server Error
+
+## Attendance Calculator
+
+The calculator uses total sessions, attended sessions
+and excused absences to calculate attendance percentage,
+student status and available absences.
+
+## Security
+
+User data is displayed using escaped EJS output.
+This prevents HTML and JavaScript entered by users
+from being executed as page content.
 
 ## Screenshots
 
-### Main Page
+Application screenshots are stored in the screenshots folder.
 
-![Main Page](screenshots/form.png)
+## Conclusion
 
-### Calculation Result
-
-![Result](screenshots/result.png)
-
-### Validation Error
-
-![Error](screenshots/error400.png)
-
-### Postman
-
-![Postman](screenshots/postman.png)
-
-### Concurrent Requests
-
-![Concurrent Requests](screenshots/concurrent.png)
-
-### Concurrent Requests History
-
-![History](screenshots/concurrent_history1.png)
+During this assignment, I worked with Express, EJS,
+CRUD operations, middleware and layered architecture.
+I also integrated my attendance calculator from Assignment 1.

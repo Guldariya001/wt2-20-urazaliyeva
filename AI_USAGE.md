@@ -1,12 +1,7 @@
 # AI Usage
 
-## Tool
-ChatGPT
+I used ChatGPT as a supporting tool during this assignment. It helped me understand Express, EJS, middleware and project structure. I also used it for code suggestions, debugging and improving documentation.
 
-## Usage
-I used ChatGPT for assistance with code development,
-debugging, and understanding backend concepts.
+I worked with the project in VS Code, integrated the suggested code, tested the application in the browser and Postman, and checked the results.
 
-## Verification
-I tested the application in Chrome and Postman.
-All 7 automated tests passed successfully.
+This assignment helped me improve my understanding of backend development, CRUD operations and REST APIs.
