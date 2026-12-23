@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Calculator</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <%- include("../partials/header") %>
+
+    <main>
+
+        <h1>Attendance Calculator</h1>
+
+        <a href="/">Home</a>
+        <a href="/clubs">Student Clubs</a>
+        <a href="/attendance/history">History</a>
+
+        <form action="/attendance/calculate" method="POST">
+
+            <label for="totalSessions">Total Sessions</label>
+            <input type="number" id="totalSessions" name="totalSessions"
+                   min="1" step="1"
+                   value="<%= values.totalSessions ?? '' %>"
+                   required>
+
+            <% if (errors.totalSessions) { %>
+                <p style="color: red;">
+                    <%= errors.totalSessions %>
+                </p>
+            <% } %>
+
+            <label for="attendedSessions">Attended Sessions</label>
+            <input type="number" id="attendedSessions" name="attendedSessions"
+                   min="0" step="1"
+                   value="<%= values.attendedSessions ?? '' %>"
+                   required>
+
+            <% if (errors.attendedSessions) { %>
+                <p style="color: red;">
+                    <%= errors.attendedSessions %>
+                </p>
+            <% } %>
+
+            <label for="excusedAbsences">Excused Absences</label>
+            <input type="number" id="excusedAbsences" name="excusedAbsences"
+                   min="0" step="1"
+                   value="<%= values.excusedAbsences ?? '' %>"
+                   required>
+
+            <% if (errors.excusedAbsences) { %>
+                <p style="color: red;">
+                    <%= errors.excusedAbsences %>
+                </p>
+            <% } %>
+
+            <button type="submit">Calculate</button>
+
+        </form>
+
+        <% if (result) { %>
+
+            <h2>Calculation Result</h2>
+
+            <p>
+                Attendance:
+                <strong><%= result.attendance.toFixed(2) %>%</strong>
+            </p>
+
+            <p>
+                Status:
+                <strong><%= result.status %></strong>
+            </p>
+
+            <p>
+                Can Miss:
+                <strong><%= result.canMiss %></strong>
+            </p>
+
+        <% } %>
+
+    </main>
+
+    <%- include("../partials/footer") %>
+
+</body>
+</html>

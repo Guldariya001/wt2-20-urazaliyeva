@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Details</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <%- include("../partials/header") %>
+
+    <main>
+
+        <h1><%= club.name %></h1>
+
+        <a href="/clubs">Back to Clubs</a>
+
+        <p><strong>ID:</strong> <%= club.id %></p>
+
+        <p><strong>Category:</strong> <%= club.category %></p>
+
+        <p><strong>Description:</strong> <%= club.description %></p>
+
+        <p><strong>Meeting Day:</strong> <%= club.meetingDay %></p>
+
+        <p><strong>Room:</strong> <%= club.room %></p>
+
+        <p><strong>Max Members:</strong> <%= club.maxMembers %></p>
+
+        <p><strong>Created At:</strong> <%= club.createdAt %></p>
+
+        <p><strong>Updated At:</strong> <%= club.updatedAt %></p>
+
+        <a href="/clubs/<%= club.id %>/edit">Edit Club</a>
+
+    </main>
+
+    <%- include("../partials/footer") %>
+
+</body>
+</html>
