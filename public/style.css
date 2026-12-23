@@ -4,88 +4,326 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f0f4f8;
-    color: #263238;
-    margin: 0;
-    padding: 25px 15px;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px;
+    line-height: 1.6;
 }
 
-main {
-    max-width: 480px;
-    margin: 30px auto;
-    padding: 25px;
-    background-color: white;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px #00000015;
-}
+/* Headings */
 
 h1 {
     text-align: center;
-    color: #2563eb;
-    font-size: 26px;
+    color: #1e3a8a;
+    font-size: 32px;
+    margin: 20px 0;
 }
 
 h2 {
+    color: #1e3a8a;
+    font-size: 24px;
+}
+
+p {
+    margin: 12px 0;
+}
+
+/* Header and navigation */
+
+header {
+    background-color: #1e3a8a;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: white;
+    margin-top: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    margin: 0;
+}
+
+nav a:hover {
+    background-color: #2563eb;
+}
+
+a {
+    display: inline-block;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+    margin: 8px 12px 8px 0;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Home page */
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.welcome {
     text-align: center;
-    font-size: 36px;
+    margin: 40px 0;
+}
+
+.welcome h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #64748b;
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.home-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 14px;
+    border-top: 5px solid #2563eb;
+    box-shadow: 0 4px 15px #0000000d;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s;
+}
+
+.home-card:hover {
+    transform: translateY(-5px);
+}
+
+.home-card h2 {
+    margin-top: 0;
+}
+
+.home-card p {
+    color: #64748b;
+    flex-grow: 1;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    text-align: center;
+    margin: 15px 0 0;
+}
+
+.btn:hover {
+    background-color: #1d4ed8;
+    text-decoration: none;
+}
+
+/* Forms */
+
+form {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0000000d;
 }
 
 label {
     display: block;
-    margin-top: 18px;
-    margin-bottom: 8px;
     font-weight: bold;
+    margin: 15px 0 6px;
 }
 
-input {
+input,
+select,
+textarea {
     width: 100%;
     padding: 12px;
-    border: 1px solid #cccccc;
-    border-radius: 6px;
-    font-size: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: white;
+    font-family: inherit;
+    font-size: 15px;
 }
 
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Buttons */
+
 button {
-    width: 100%;
-    padding: 13px;
-    margin-top: 20px;
     background-color: #2563eb;
     color: white;
     border: none;
-    border-radius: 6px;
-    font-size: 16px;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-size: 15px;
     cursor: pointer;
+    margin-top: 18px;
+    transition: background-color 0.2s;
 }
 
 button:hover {
     background-color: #1d4ed8;
 }
 
-a {
-    display: inline-block;
-    color: #2563eb;
-    margin: 12px 8px 0 0;
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin: 25px 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #0000000d;
 }
 
-nav {
-    text-align: center;
-    margin-top: 15px;
-}
-
-footer {
-    text-align: center;
-    color: #64748b;
+th {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 15px;
+    text-align: left;
     font-size: 14px;
 }
 
+td {
+    padding: 14px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+tbody tr:hover {
+    background-color: #eff6ff;
+}
+
+td a {
+    margin: 3px;
+    padding: 6px 10px;
+    border-radius: 5px;
+    background-color: #dbeafe;
+}
+
+td a[href$="/edit"] {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+td form {
+    display: inline;
+    padding: 0;
+    margin: 0;
+    background: none;
+    box-shadow: none;
+}
+
+td button {
+    background-color: #dc2626;
+    padding: 7px 12px;
+    margin: 3px;
+    font-size: 13px;
+}
+
+td button:hover {
+    background-color: #b91c1c;
+}
+
+/* Search and filter */
+
+form[action="/clubs"][method="GET"] {
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+form[action="/clubs"][method="GET"] label {
+    margin: 0;
+}
+
+form[action="/clubs"][method="GET"] input,
+form[action="/clubs"][method="GET"] select {
+    width: auto;
+    flex: 1;
+    min-width: 140px;
+}
+
+form[action="/clubs"][method="GET"] button {
+    margin: 0;
+}
+
+/* Attendance calculator */
+
+form[action="/attendance/calculate"] {
+    max-width: 550px;
+}
+
+form[action="/attendance/calculate"] button {
+    width: 100%;
+}
+
+form[action="/attendance/history/clear"] {
+    background: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+form[action="/attendance/history/clear"] button {
+    background-color: #dc2626;
+}
+
+form[action="/attendance/history/clear"] button:hover {
+    background-color: #b91c1c;
+}
+
+/* Errors and status */
+
 .error {
     color: #dc2626;
-    font-size: 13px;
+    font-size: 14px;
 }
 
 .status {
     padding: 12px;
-    border-radius: 6px;
+    border-radius: 8px;
     text-align: center;
     font-weight: bold;
 }
@@ -106,7 +344,53 @@ footer {
 }
 
 .history-item {
-    border-bottom: 1px solid #dddddd;
-    padding: 10px 0;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 12px 0;
     overflow-wrap: anywhere;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 50px;
+    padding: 20px;
+    border-top: 1px solid #cbd5e1;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .home-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-card {
+        padding: 20px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    form[action="/clubs"][method="GET"] {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    form[action="/clubs"][method="GET"] input,
+    form[action="/clubs"][method="GET"] select {
+        width: 100%;
+    }
 }

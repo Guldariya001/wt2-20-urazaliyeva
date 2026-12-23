@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance History</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <%- include("../partials/header") %>
+
+    <main>
+
+        <h1>Attendance History</h1>
+
+        <a href="/">Home</a>
+        <a href="/attendance">Back to Calculator</a>
+        <a href="/clubs">Student Clubs</a>
+
+        <% if (history.length === 0) { %>
+
+            <p>No calculations yet.</p>
+
+        <% } else { %>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Total Sessions</th>
+                        <th>Attended</th>
+                        <th>Excused</th>
+                        <th>Attendance</th>
+                        <th>Status</th>
+                        <th>Can Miss</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <% history.forEach(record => { %>
+                        <tr>
+                            <td><%= record.input.totalSessions %></td>
+                            <td><%= record.input.attendedSessions %></td>
+                            <td><%= record.input.excusedAbsences %></td>
+                            <td><%= record.result.attendance.toFixed(2) %>%</td>
+                            <td><%= record.result.status %></td>
+                            <td><%= record.result.canMiss %></td>
+                            <td><%= record.createdAt %></td>
+                        </tr>
+                    <% }); %>
+                </tbody>
+            </table>
+
+            <form action="/attendance/history/clear"
+                  method="POST"
+                  onsubmit="return confirm('Clear all calculation history?')">
+
+                <button type="submit">Clear History</button>
+
+            </form>
+
+        <% } %>
+
+    </main>
+
+    <%- include("../partials/footer") %>
+
+</body>
+</html>

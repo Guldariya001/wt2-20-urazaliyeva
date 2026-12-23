@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Clubs and Attendance</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <%- include("partials/header") %>
+
+    <main>
+
+        <section class="welcome">
+            <h2>Welcome to Student Portal</h2>
+            <p>Manage student clubs and calculate your attendance.</p>
+        </section>
+
+        <div class="home-grid">
+
+            <section class="home-card">
+                <h2>Student Clubs</h2>
+                <p>View, create, edit and delete student clubs.
+                   Search and filter clubs by category.</p>
+
+                <a class="btn" href="/clubs">View Clubs</a>
+            </section>
+
+            <section class="home-card">
+                <h2>Attendance Calculator</h2>
+                <p>Calculate your attendance percentage,
+                   check your status and available absences.</p>
+
+                <a class="btn" href="/calculator">Calculate Attendance</a>
+            </section>
+
+            <section class="home-card">
+                <h2>Attendance History</h2>
+                <p>View your previous attendance calculations.</p>
+
+                <a class="btn" href="/attendance/history">View History</a>
+            </section>
+
+        </div>
+
+    </main>
+
+    <%- include("partials/footer") %>
+
+</body>
+</html>

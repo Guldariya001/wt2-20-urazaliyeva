@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Clubs</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <%- include("../partials/header") %>
+
+    <main>
+
+        <h1>Student Clubs</h1>
+
+        <a href="/">Home</a>
+        <a href="/clubs/new">Add New Club</a>
+
+        <% if (query.msg === "deleted") { %>
+            <p style="color: green;">Club deleted successfully.</p>
+        <% } %>
+
+        <form action="/clubs" method="GET">
+
+            <label for="q">Search</label>
+            <input type="text" id="q" name="q"
+                   placeholder="Search club..."
+                   value="<%= query.q ?? query.search ?? '' %>">
+
+            <label for="category">Category</label>
+            <select id="category" name="category">
+
+                <option value="">All categories</option>
+
+                <% const categories = [
+                    "Technology",
+                    "Education",
+                    "Sport",
+                    "Art",
+                    "Social"
+                ]; %>
+
+                <% categories.forEach(category => { %>
+                    <option value="<%= category %>"
+                        <%= query.category === category ? "selected" : "" %>>
+                        <%= category %>
+                    </option>
+                <% }); %>
+
+            </select>
+
+            <label for="sort">Sort by</label>
+            <select id="sort" name="sort">
+
+                <option value="">Default</option>
+
+                <option value="name"
+                    <%= query.sort === "name" ? "selected" : "" %>>
+                    Name
+                </option>
+
+                <option value="members"
+                    <%= query.sort === "members" ? "selected" : "" %>>
+                    Max Members
+                </option>
+
+            </select>
+
+            <label for="order">Order</label>
+            <select id="order" name="order">
+
+                <option value="asc"
+                    <%= query.order !== "desc" ? "selected" : "" %>>
+                    Ascending
+                </option>
+
+                <option value="desc"
+                    <%= query.order === "desc" ? "selected" : "" %>>
+                    Descending
+                </option>
+
+            </select>
+
+            <button type="submit">Apply</button>
+
+            <a href="/clubs">Reset</a>
+
+        </form>
+
+        <p>Total clubs: <%= clubs.length %></p>
+
+        <table border="1" cellpadding="10">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>Meeting Day</th>
+                    <th>Room</th>
+                    <th>Max Members</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <% if (clubs.length === 0) { %>
+                    <tr>
+                        <td colspan="6">No clubs found.</td>
+                    </tr>
+                <% } %>
+
+                <% clubs.forEach(club => { %>
+                    <tr>
+                        <td><%= club.name %></td>
+                        <td><%= club.category %></td>
+                        <td><%= club.meetingDay %></td>
+                        <td><%= club.room %></td>
+                        <td><%= club.maxMembers %></td>
+
+                        <td>
+                            <a href="/clubs/<%= club.id %>">View</a>
+
+                            <a href="/clubs/<%= club.id %>/edit">Edit</a>
+
+                            <form method="POST"
+                                  action="/clubs/<%= club.id %>/delete"
+                                  style="display:inline"
+                                  onsubmit="return confirm('Are you sure you want to delete this club?')">
+
+                                <button type="submit">Delete</button>
+
+                            </form>
+                        </td>
+                    </tr>
+                <% }); %>
+
+            </tbody>
+        </table>
+
+    </main>
+
+    <%- include("../partials/footer") %>
+
+</body>
+</html>

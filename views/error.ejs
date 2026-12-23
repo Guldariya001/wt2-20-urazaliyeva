@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <%- include("partials/header") %>
+
+    <main>
+
+        <h1>Error <%= status %></h1>
+
+        <p><%= message %></p>
+
+        <a href="/">Back to Home</a>
+
+        <a href="/clubs">Back to Clubs</a>
+
+    </main>
+
+    <%- include("partials/footer") %>
+
+</body>
+</html>
