@@ -1,0 +1,90 @@
+[
+  {
+    "id": "a3f82b10-7c21-4d91-8a32-51e4b6c29001",
+    "name": "IT Club",
+    "category": "Technology",
+    "description": "Programming and software development",
+    "meetingDay": "Monday",
+    "room": "B-201",
+    "maxMembers": 30,
+    "createdAt": "2026-12-22T10:00:00.000Z",
+    "updatedAt": "2026-12-22T10:00:00.000Z"
+  },
+  {
+    "id": "b4e93c21-8d32-4e82-9b43-62f5c7d39002",
+    "name": "English Club",
+    "category": "Education",
+    "description": "English speaking practice",
+    "meetingDay": "Tuesday",
+    "room": "C-105",
+    "maxMembers": 25,
+    "createdAt": "2026-12-22T10:00:00.000Z",
+    "updatedAt": "2026-12-22T10:00:00.000Z"
+  },
+  {
+    "id": "c5a04d32-9e43-4f73-8c54-73a6d8e49003",
+    "name": "Football Club",
+    "category": "Sport",
+    "description": "Football training and competitions",
+    "meetingDay": "Friday",
+    "room": "Sport Hall",
+    "maxMembers": 20,
+    "createdAt": "2026-12-22T10:00:00.000Z",
+    "updatedAt": "2026-12-22T10:00:00.000Z"
+  },
+  {
+    "id": "d6b15e43-1f54-4a64-9d65-84b7e9f59004",
+    "name": "Art Club",
+    "category": "Art",
+    "description": "Drawing and painting",
+    "meetingDay": "Wednesday",
+    "room": "A-302",
+    "maxMembers": 15,
+    "createdAt": "2026-12-22T10:00:00.000Z",
+    "updatedAt": "2026-12-22T10:00:00.000Z"
+  },
+  {
+    "id": "e7c26f54-2a65-4b55-8e76-95c8f1a69005",
+    "name": "Debate Club",
+    "category": "Education",
+    "description": "Public speaking and debates",
+    "meetingDay": "Thursday",
+    "room": "B-104",
+    "maxMembers": 25,
+    "createdAt": "2026-12-22T10:00:00.000Z",
+    "updatedAt": "2026-12-22T10:00:00.000Z"
+  },
+  {
+    "id": "f8d37a65-3b76-4c46-9f87-a6d9b2c79006",
+    "name": "AI Club",
+    "category": "Technology",
+    "description": "Artificial intelligence projects. Sample record by Guldariya Urazaliyeva.",
+    "meetingDay": "Monday",
+    "room": "C-301",
+    "maxMembers": 30,
+    "createdAt": "2026-12-22T10:00:00.000Z",
+    "updatedAt": "2026-12-23T10:09:00.000Z"
+  },
+  {
+    "id": "a9e48b76-4c87-4d37-8a98-b7e1c3d89007",
+    "name": "Music Club",
+    "category": "Art",
+    "description": "Music practice and performances",
+    "meetingDay": "Saturday",
+    "room": "A-205",
+    "maxMembers": 20,
+    "createdAt": "2026-12-22T10:00:00.000Z",
+    "updatedAt": "2026-12-22T10:00:00.000Z"
+  },
+  {
+    "id": "b1f59c87-5d98-4e28-9b19-c8f2d4e99008",
+    "name": "Volunteer Club",
+    "category": "Social",
+    "description": "Volunteer activities and events",
+    "meetingDay": "Friday",
+    "room": "B-202",
+    "maxMembers": 40,
+    "createdAt": "2026-12-22T10:00:00.000Z",
+    "updatedAt": "2026-12-22T10:00:00.000Z"
+  }
+]
